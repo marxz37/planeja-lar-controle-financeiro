@@ -39,9 +39,9 @@ Valores: Trabalho duro, ordem e planejamento financeiro.
 
 Resumo: Beatriz é uma gerente de loja de 45 anos. Ela tem um perfil bastante organizado, metódico e cuidadoso (embora seja descrita como um pouco "mandona"). Seus maiores sonhos são comprar uma casa e viajar para o exterior, e ela equilibra sua rotina com aulas de pilates e tricô.
 
-![Persona 1](/docs/images/persona1.png)
+![Ficha da persona Beatriz](personas/beatriz.png)
 
-![Historia](/docs/images/Historia%20Beatriz.png)
+![Histórias de usuário de Beatriz](personas/historias-beatriz.png)
 
 ## Persona 2
 Nome: Carla Roberta Silva
@@ -70,9 +70,9 @@ Valores: Solidariedade, esforço próprio e, acima de tudo, o bem-estar da famí
 
 Resumo: Carla é uma jovem de 21 anos que trabalha como operadora de caixa. Por ter precisado amadurecer rápido, ela desenvolveu um forte senso de responsabilidade e persistência, sendo o tipo de pessoa que não desiste fácil diante das dificuldades. Apesar de se mostrar um pouco ansiosa em relação ao dinheiro e ao seu futuro, ela tem um bom coração e gosta de ajudar os outros quando pode. Seus grandes sonhos são voltados para a construção de uma vida melhor: ela deseja entrar para a faculdade, comprar um carro e, o mais importante, dar um bom futuro para o seu filho. Para relaxar, seu hobby favorito é o cinema.
 
-![Persona 2](/docs/images/persona2.png)
+![Ficha da persona Carla](personas/carla.png)
 
-![Historia](/docs/images/Historia%20Carla.png)
+![Histórias de usuário de Carla](personas/historias-carla.png)
 
 ## Persona 3
 Nome: Roberto Alves
@@ -101,9 +101,9 @@ Valores: Pragmatismo, ética de trabalho e cuidado com os seus.
 
 Resumo: Roberto é um Microempreendedor Individual (MEI) de 28 anos. Ele tem uma personalidade muito prática, determinada e responsável, mas que acaba ficando um pouco estressado devido ao peso das obrigações do dia a dia. Seus grandes sonhos giram em torno do seu negócio e de seus entes queridos: ele quer fazer sua empresa crescer, alcançar a estabilidade financeira, ajudar a família e, consequentemente, garantir uma vida mais confortável. Nos momentos de lazer, para desestressar, o seu hobby favorito é assistir futebol.
 
-![Persona 3](/docs/images/persona3.png)
+![Ficha da persona Roberto](personas/roberto.png)
 
-![Historia](/docs/images/Historia%20Roberto.png)
+![Histórias de usuário de Roberto](personas/historias-roberto.png)
 
 ## Persona 4
 Nome: Gustavo Moreira
@@ -122,9 +122,9 @@ Escolaridade: Graduando (Estudante Universitário)
 
 Resumo: Gustavo é um jovem estagiário de 19 anos. Ele tem uma personalidade bastante descontraída, sociável e independente, mas reconhece que é um pouco desorganizado no dia a dia. Seus maiores sonhos estão focados na construção da sua independência: ele deseja se formar na faculdade, conseguir um bom emprego, alcançar a estabilidade financeira e, futuramente, morar sozinho (já que hoje divide apartamento). Nas horas vagas, ele divide seus hobbies entre jogar online e sair com os amigos.
 
-![Persona 4](/docs/images/persona4.png)
+![Ficha da persona Gustavo](personas/gustavo.png)
 
-![Historia](/docs/images/Historia%20Gustavo.png)
+![Histórias de usuário de Gustavo](personas/historias-gustavo.png)
 
 ## Histórias de Usuários
 

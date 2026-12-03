@@ -30,13 +30,22 @@ Abra `src/index.html` em um navegador moderno. Para evitar restrições do naveg
 
 ```text
 .
-├── docs/          # Documentação acadêmica e planejamento
+├── docs/          # Documentação e materiais acadêmicos
+│   ├── apresentacao/
+│   ├── personas/
+│   └── stakeholders/
 ├── src/           # Código-fonte da aplicação
 │   ├── css/
 │   ├── js/
 │   └── index.html
 └── CITATION.cff
 ```
+
+## Materiais do projeto
+
+- [Apresentação final (PDF)](docs/apresentacao/apresentacao-final.pdf) — slides da entrega, com o problema, a solução, as telas e a arquitetura.
+- [Personas e histórias de usuário](docs/personas/) — fichas de Beatriz, Carla, Roberto e Gustavo.
+- [Stakeholders e matriz CSD](docs/stakeholders/) — materiais da etapa de pesquisa e planejamento.
 
 ## Contexto acadêmico e créditos
 

@@ -59,5 +59,6 @@ Contexto e Hierarquia: São os dependentes financeiros, mas têm um alto poder d
 Relação com a Tecnologia: Nativos digitais. Eles têm o papel de facilitar a adesão dos pais a novas tecnologias (como quebrar a barreira do medo do Open Finance) e respondem muito bem a estímulos de gamificação.
 Conhecimento Prévio: Estão na fase de construção da educação financeira. No aplicativo, serão os principais engajados em mecânicas cooperativas, como a "Vaquinha Familiar", aprendendo sobre poupança na prática.
 
-![Mapa de Stackholders](/docs/images/Mapa_de_Stakeholders.png)
- 
+![Mapa de stakeholders do Planeja Lar](images/Mapa_de_Stakeholders.png)
+
+[Matriz CSD e mapa de stakeholders (PDF)](stakeholders/matriz-csd-e-mapa-de-stakeholders.pdf).
